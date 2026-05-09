@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Pathology Module</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', sans-serif; background: #f5f7fa; color: #333; }
+    nav { background: #1565c0; color: white; padding: 0 24px; display: flex; align-items: center; height: 56px; gap: 32px; }
+    nav a { color: white; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 0; border-bottom: 2px solid transparent; }
+    nav a.active, nav a:hover { border-bottom-color: #fff; }
+    nav .title { font-size: 18px; font-weight: 600; margin-right: 16px; }
+    .container { max-width: 1100px; margin: 32px auto; padding: 0 24px; }
+    .card { background: white; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,.12); padding: 24px; margin-bottom: 24px; }
+    h2 { font-size: 20px; margin-bottom: 20px; color: #1565c0; }
+    table { width: 100%; border-collapse: collapse; }
+    th { background: #e3f2fd; text-align: left; padding: 10px 12px; font-size: 13px; color: #1565c0; }
+    td { padding: 10px 12px; border-bottom: 1px solid #f0f0f0; font-size: 13px; }
+    tr:last-child td { border-bottom: none; }
+    .form-row { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+    .field { display: flex; flex-direction: column; gap: 4px; flex: 1; min-width: 180px; }
+    label { font-size: 12px; color: #666; font-weight: 500; }
+    input, select, textarea { border: 1px solid #ddd; border-radius: 4px; padding: 8px 10px; font-size: 13px; outline: none; }
+    input:focus, select:focus, textarea:focus { border-color: #1565c0; }
+    textarea { resize: vertical; min-height: 72px; }
+    .btn { padding: 8px 20px; border: none; border-radius: 4px; cursor: pointer; font-size: 13px; font-weight: 500; }
+    .btn-primary { background: #1565c0; color: white; }
+    .btn-primary:hover { background: #0d47a1; }
+    .btn-success { background: #2e7d32; color: white; }
+    .btn-success:hover { background: #1b5e20; }
+    .btn-danger { background: #c62828; color: white; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 12px; font-size: 11px; font-weight: 600; }
+    .badge-pending { background: #fff3e0; color: #e65100; }
+    .badge-completed { background: #e8f5e9; color: #2e7d32; }
+    .search-row { display: flex; gap: 8px; margin-bottom: 16px; align-items: center; }
+    .search-row input { flex: 1; }
+    .msg-success { color: #2e7d32; font-size: 13px; margin-top: 8px; }
+    .msg-error { color: #c62828; font-size: 13px; margin-top: 8px; }
+    .section-title { font-size: 15px; font-weight: 600; color: #333; margin: 20px 0 12px; }
+    .tabs { display: flex; gap: 0; border-bottom: 2px solid #e3f2fd; margin-bottom: 20px; }
+    .tab { padding: 8px 20px; cursor: pointer; font-size: 13px; border-bottom: 2px solid transparent; margin-bottom: -2px; }
+    .tab.active { border-bottom-color: #1565c0; color: #1565c0; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <app-root></app-root>
+</body>
+</html>
